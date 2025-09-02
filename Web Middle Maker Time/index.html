@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Прогноз погоди</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="search-container">
+    <input id="city" type="text" placeholder="Введи назву міста..." />
+    <button onclick="search_weather()">Показати погоду</button>
+    <div id="suggestions" class="suggestions-box"></div>
+  </div>
+
+  <div id="error" class="error-message"></div>
+  <div id="weather" class="weather-container"></div>
+  <div id="unit-toggle" class="unit-toggle">
+    <button id="celsius-btn" class="unit-btn active" onclick="switchTocelsius()">°C</button>
+    <button id="fahrenheit-btn" class="unit-btn" onclick="switchToFahrenheit()">°F</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
